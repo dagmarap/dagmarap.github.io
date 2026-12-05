@@ -1,7 +1,9 @@
 # Strona gabinetu Dagmary Piotrowskiej
 
-Statyczna strona Jekyll publikowana przez GitHub Pages. Bieżąca domena to
-`psychodietetyk-piotrowska.pl`; plik `CNAME` pozostaje bez zmian.
+Statyczna strona Jekyll publikowana przez GitHub Pages. Docelowa domena to
+`piotrowskapsychoterapia.pl`. Plik `CNAME` i adres `url` w `_config.yml`
+muszą wskazywać tę samą domenę. Adresy kanoniczne, metadane udostępniania,
+mapa witryny i `robots.txt` korzystają z tej konfiguracji.
 
 ## Edycja treści
 
@@ -54,7 +56,9 @@ Stary adres `/efekt-jo-jo` zawiera nowy tekst. `/zaburzenia-odzywiania` przekier
 na `/rodzina-anoreksja`, a `/praca-psychodietetyka` do aktualnej oferty.
 Mapa witryny zawiera stronę główną i cztery aktualne artykuły.
 
-Zmiana domeny na `dagmarapiotrowska.pl` jest odłożona na później. Nie zmieniono DNS
-ani ustawień wizytówki Google. Godziny w Google trzeba aktualizować osobno;
+W grudniu 2026 wybrano domenę `piotrowskapsychoterapia.pl` zamiast wcześniej
+rozważanej `dagmarapiotrowska.pl`. Starą domenę `psychodietetyk-piotrowska.pl`
+przedłużono o rok na czas przekierowywania dotychczasowych adresów.
+Ustawienia wizytówki Google aktualizuje się osobno. Godziny w Google trzeba aktualizować osobno;
 w chwili sprawdzania profil wskazywał otwarcie w poniedziałek o 09:00,
 a dokument do strony podaje 10:00.
